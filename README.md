@@ -86,15 +86,13 @@ Adding month 3 of 2026 with 240.5 kWh gives a bill of **1564.50 Tk**:
 - **Edge cases.** The program handles a missing data file, a duplicate month, and a full record store.
 - **Descriptive names.** Variables and functions are named for what they do, so the code reads like the problem it solves.
 
-## Limitations and next steps
+## Limitations
 
 - Tariff rates and limits are sample values, not real utility rates
 - Stores at most 100 records
 - Records can only be added, not edited or deleted
 - Records aren't sorted by date
 
-A v2 could use `struct`s, dynamic memory, edit and delete, sorting, and separate tariffs for homes, shops and factories.
-
 ## About
 
-First-semester project for the Structured Programming Language Lab at UITS (Autumn 2026), built as a team of three. I designed the program and wrote all the code and the flowchart. Ratul tested it, and Ratul and Mahfuz prepared the presentation slides.
+Final project for the Structured Programming Language Lab at UITS, first semester (Autumn 2026). Built as a team of three, where I handled the program design and implementation.
